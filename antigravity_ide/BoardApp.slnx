@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BoardApp.Api/BoardApp.Api.csproj" />
+    <Project Path="src/BoardApp.Shared/BoardApp.Shared.csproj" />
+    <Project Path="src/BoardApp.Wpf/BoardApp.Wpf.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/BoardApp.Tests/BoardApp.Tests.csproj" />
+  </Folder>
+</Solution>
